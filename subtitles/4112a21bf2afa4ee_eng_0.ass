@@ -1,0 +1,290 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:26.77,0:01:27.89,Default,,0,0,0,,In Roccaluce,
+Dialogue: 0,0:01:27.97,0:01:29.29,Default,,0,0,0,,Bloom finds Daphne
+Dialogue: 0,0:01:29.37,0:01:33.01,Default,,0,0,0,,and she also sees the faces of\Nher beloved family from her past.
+Dialogue: 0,0:01:33.09,0:01:36.05,Default,,0,0,0,,She realizes that\Nshe still has the power inside her,
+Dialogue: 0,0:01:36.13,0:01:38.81,Default,,0,0,0,,but she must believe in it\Nin order to release it!
+Dialogue: 0,0:01:38.89,0:01:41.53,Default,,0,0,0,,In Magix, Sky is almost defeated
+Dialogue: 0,0:01:41.61,0:01:43.61,Default,,0,0,0,,but Bloom manages to save him.
+Dialogue: 0,0:01:43.69,0:01:46.73,Default,,0,0,0,,The Dark Army is already\Nmarching towards Alfea...
+Dialogue: 0,0:01:46.81,0:01:48.29,Default,,0,0,0,,This is the final battle!
+Dialogue: 0,0:02:16.81,0:02:17.85,Default,,0,0,0,,PEPE AND KIKO TREMBLE
+Dialogue: 0,0:02:17.93,0:02:19.21,Default,,0,0,0,,Alright, this it is.
+Dialogue: 0,0:02:19.29,0:02:22.49,Default,,0,0,0,,Hold your positions, everyone.\NThe stakes've never been higher.
+Dialogue: 0,0:02:31.73,0:02:33.85,Default,,0,0,0,,MONSTERS GROWL
+Dialogue: 0,0:02:43.89,0:02:45.49,Default,,0,0,0,,Alfea.
+Dialogue: 0,0:02:47.13,0:02:49.13,Default,,0,0,0,,MONSTERS GROWL
+Dialogue: 0,0:03:04.37,0:03:05.61,Default,,0,0,0,,Attack.
+Dialogue: 0,0:03:07.05,0:03:08.61,Default,,0,0,0,,MONSTERS SCREECH
+Dialogue: 0,0:03:10.09,0:03:11.61,Default,,0,0,0,,THEY SCREAM
+Dialogue: 0,0:03:11.69,0:03:13.33,Default,,0,0,0,,Protecta litar!
+Dialogue: 0,0:03:19.53,0:03:21.25,Default,,0,0,0,,STORMY CACKLES EVILLY
+Dialogue: 0,0:03:22.25,0:03:26.01,Default,,0,0,0,,Do they really think that\Ntheir silly barrier can stop us?
+Dialogue: 0,0:03:27.13,0:03:29.09,Default,,0,0,0,,THE DARK DRAGON ROARS
+Dialogue: 0,0:03:30.93,0:03:32.25,Default,,0,0,0,,Ah!
+Dialogue: 0,0:03:32.33,0:03:34.29,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:03:34.37,0:03:37.41,Default,,0,0,0,,You got it coming, you evil witches!
+Dialogue: 0,0:03:37.49,0:03:38.65,Default,,0,0,0,,FLORA BLOWS
+Dialogue: 0,0:03:41.65,0:03:43.41,Default,,0,0,0,,Ahh...
+Dialogue: 0,0:03:43.49,0:03:45.41,Default,,0,0,0,,What's this?
+Dialogue: 0,0:03:45.49,0:03:46.49,Default,,0,0,0,,Yuck-o!
+Dialogue: 0,0:03:46.57,0:03:48.17,Default,,0,0,0,,FLORA GROWLS WITH RAGE
+Dialogue: 0,0:03:49.61,0:03:50.77,Default,,0,0,0,,Yahh!
+Dialogue: 0,0:03:50.85,0:03:52.17,Default,,0,0,0,,SHOOTING AND BANGS
+Dialogue: 0,0:03:55.13,0:03:57.05,Default,,0,0,0,,THE MONSTERS SCREECH
+Dialogue: 0,0:04:06.49,0:04:08.41,Default,,0,0,0,,We won't be able\Nto hold out for long.
+Dialogue: 0,0:04:08.49,0:04:09.97,Default,,0,0,0,,What's gonna happen to us?
+Dialogue: 0,0:04:10.05,0:04:11.05,Default,,0,0,0,,Hmph.
+Dialogue: 0,0:04:13.93,0:04:15.09,Default,,0,0,0,,ICY CHUCKLES
+Dialogue: 0,0:04:16.33,0:04:17.45,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:18.93,0:04:20.09,Default,,0,0,0,,FLAMES CRACKLE LOUDLY
+Dialogue: 0,0:04:21.49,0:04:22.85,Default,,0,0,0,,THE GLODEN DRAGON ROARS
+Dialogue: 0,0:04:22.93,0:04:23.93,Default,,0,0,0,,CHEERING
+Dialogue: 0,0:04:24.01,0:04:25.25,Default,,0,0,0,,Alright.
+Dialogue: 0,0:04:25.33,0:04:27.49,Default,,0,0,0,,Hey, Sky!\NIt sure is good to see you again.
+Dialogue: 0,0:04:27.57,0:04:29.69,Default,,0,0,0,,Hey, everybody! Mind if I join in?
+Dialogue: 0,0:04:30.81,0:04:32.29,Default,,0,0,0,,It's not possible!
+Dialogue: 0,0:04:32.37,0:04:34.45,Default,,0,0,0,,I can't believe this!
+Dialogue: 0,0:04:34.53,0:04:35.53,Default,,0,0,0,,STORMY GROWLS
+Dialogue: 0,0:04:35.61,0:04:36.61,Default,,0,0,0,,DARCY GULPS
+Dialogue: 0,0:04:37.97,0:04:40.73,Default,,0,0,0,,You thought you were rid of me,\Ndidn't you, Icy?
+Dialogue: 0,0:04:40.81,0:04:42.45,Default,,0,0,0,,Well, you thought wrong.
+Dialogue: 0,0:04:42.53,0:04:43.89,Default,,0,0,0,,Argh ahh!
+Dialogue: 0,0:04:45.85,0:04:47.73,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:04:47.81,0:04:49.37,Default,,0,0,0,,What do you think you're doing?
+Dialogue: 0,0:04:49.45,0:04:50.53,Default,,0,0,0,,You seem to forget that
+Dialogue: 0,0:04:50.61,0:04:51.89,Default,,0,0,0,,you're not the only one
+Dialogue: 0,0:04:51.97,0:04:54.13,Default,,0,0,0,,who possesses\Nthe power of the Dragon.
+Dialogue: 0,0:04:54.21,0:04:56.53,Default,,0,0,0,,THE WINX GIVE ANGRY GROWLS
+Dialogue: 0,0:04:56.61,0:04:58.89,Default,,0,0,0,,FLORA: But Bloom's not alone\Nthis time!
+Dialogue: 0,0:05:01.37,0:05:02.93,Default,,0,0,0,,I don't know how you do it, Bloom,
+Dialogue: 0,0:05:03.01,0:05:05.77,Default,,0,0,0,,but you always push my buttons.
+Dialogue: 0,0:05:05.85,0:05:06.85,Default,,0,0,0,,THE WINX SCREAM
+Dialogue: 0,0:05:06.93,0:05:08.17,Default,,0,0,0,,BLOO GRUNTS WITH EFFORT
+Dialogue: 0,0:05:10.01,0:05:11.41,Default,,0,0,0,,THE TRIX SCREAM
+Dialogue: 0,0:05:11.49,0:05:13.21,Default,,0,0,0,,Hahh! Arrrrrgh!
+Dialogue: 0,0:05:18.73,0:05:19.73,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:05:21.37,0:05:22.37,Default,,0,0,0,,Yahh!
+Dialogue: 0,0:05:22.45,0:05:23.45,Default,,0,0,0,,BOTH: Huh?!
+Dialogue: 0,0:05:25.13,0:05:26.13,Default,,0,0,0,,FLORA BLOWS
+Dialogue: 0,0:05:26.21,0:05:27.25,Default,,0,0,0,,What in the...
+Dialogue: 0,0:05:27.33,0:05:29.45,Default,,0,0,0,,BOTH: Ah!
+Dialogue: 0,0:05:31.69,0:05:34.97,Default,,0,0,0,,SHOOTING NOISES
+Dialogue: 0,0:05:39.61,0:05:41.53,Default,,0,0,0,,SOUNDS OF COMBAT
+Dialogue: 0,0:05:47.01,0:05:48.93,Default,,0,0,0,,Where in the world did\Nyou and Bloom go?
+Dialogue: 0,0:05:49.01,0:05:51.97,Default,,0,0,0,,Well, we parked the Space-spider\Nin the dark forest and...
+Dialogue: 0,0:05:52.05,0:05:53.05,Default,,0,0,0,,Yah!
+Dialogue: 0,0:05:53.13,0:05:54.33,Default,,0,0,0,,...we went for a walk!
+Dialogue: 0,0:05:54.41,0:05:55.49,Default,,0,0,0,,So how did it go?
+Dialogue: 0,0:05:57.53,0:06:00.01,Default,,0,0,0,,Well, we wanted to be alone and,\Nbelieve me, we were!
+Dialogue: 0,0:06:00.09,0:06:02.13,Default,,0,0,0,,Magix is a total ghost town, Riven.
+Dialogue: 0,0:06:02.21,0:06:04.65,Default,,0,0,0,,The Trix have outdone themselves\Nthis time.
+Dialogue: 0,0:06:04.73,0:06:08.21,Default,,0,0,0,,Yeah. I think Bloom has just\Nabout had it with them.
+Dialogue: 0,0:06:08.29,0:06:10.33,Default,,0,0,0,,MONSTER ROARS
+Dialogue: 0,0:06:15.01,0:06:17.29,Default,,0,0,0,,Hey, guys! Just thought I would\Ngive you a hand.
+Dialogue: 0,0:06:18.73,0:06:19.73,Default,,0,0,0,,BOTH: Huh?!
+Dialogue: 0,0:06:24.73,0:06:25.97,Default,,0,0,0,,CODATORTA: Yargh!
+Dialogue: 0,0:06:29.33,0:06:31.37,Default,,0,0,0,,KIKO AND PEPE YELP IN PANIC
+Dialogue: 0,0:06:41.33,0:06:42.33,Default,,0,0,0,,Arghh!
+Dialogue: 0,0:06:45.57,0:06:47.69,Default,,0,0,0,,Grrrrr argh!
+Dialogue: 0,0:06:47.77,0:06:48.77,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:06:56.81,0:06:58.61,Default,,0,0,0,,Seems your aim is a bit off!
+Dialogue: 0,0:06:58.69,0:06:59.89,Default,,0,0,0,,Yah!
+Dialogue: 0,0:06:59.97,0:07:00.97,Default,,0,0,0,,BLOOM STRAINS
+Dialogue: 0,0:07:13.09,0:07:14.29,Default,,0,0,0,,STELLA GROWLS ANGRILY
+Dialogue: 0,0:07:29.05,0:07:30.61,Default,,0,0,0,,THE TRIX SCREAM
+Dialogue: 0,0:07:30.69,0:07:31.69,Default,,0,0,0,,DARCY: Huh?
+Dialogue: 0,0:07:31.77,0:07:33.45,Default,,0,0,0,,Flower Twister.
+Dialogue: 0,0:07:33.53,0:07:35.41,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:07:35.49,0:07:37.53,Default,,0,0,0,,Let's add a touch of music to this.
+Dialogue: 0,0:07:39.17,0:07:40.17,Default,,0,0,0,,#ROCK MUSIC
+Dialogue: 0,0:07:40.25,0:07:41.69,Default,,0,0,0,,THE TRIX: Ah!
+Dialogue: 0,0:07:41.77,0:07:43.57,Default,,0,0,0,,Alright. That's enough.
+Dialogue: 0,0:07:43.65,0:07:44.89,Default,,0,0,0,,Arrrrrrgh!
+Dialogue: 0,0:07:48.65,0:07:49.73,Default,,0,0,0,,ICY GROWLS
+Dialogue: 0,0:07:58.21,0:08:00.41,Default,,0,0,0,,Ahahahahaha ha ha.
+Dialogue: 0,0:08:00.49,0:08:02.65,Default,,0,0,0,,Ahahahahahah ha ha(!)
+Dialogue: 0,0:08:02.73,0:08:04.41,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:08:06.53,0:08:07.53,Default,,0,0,0,,SPLASH!
+Dialogue: 0,0:08:10.13,0:08:11.41,Default,,0,0,0,,Grrrr!
+Dialogue: 0,0:08:11.49,0:08:13.13,Default,,0,0,0,,THE POND CREAKS
+Dialogue: 0,0:08:14.21,0:08:15.45,Default,,0,0,0,,EVIL CHUCKLE
+Dialogue: 0,0:08:19.89,0:08:21.33,Default,,0,0,0,,LAUGHS
+Dialogue: 0,0:08:25.45,0:08:26.61,Default,,0,0,0,,THE ICE CRACKS
+Dialogue: 0,0:08:35.45,0:08:37.53,Default,,0,0,0,,FIGHTING NOISES
+Dialogue: 0,0:08:40.21,0:08:41.57,Default,,0,0,0,,Huh? Oh! Waah!
+Dialogue: 0,0:09:16.37,0:09:17.85,Default,,0,0,0,,Grrr argh!
+Dialogue: 0,0:09:28.93,0:09:31.93,Default,,0,0,0,,The strength of these creatures\Nis linked to the Trix's power.
+Dialogue: 0,0:09:32.01,0:09:35.41,Default,,0,0,0,,As the witches' energy drops\Nso does the might of their army.
+Dialogue: 0,0:09:35.49,0:09:38.41,Default,,0,0,0,,Now, where are Bloom and Icy?
+Dialogue: 0,0:09:38.49,0:09:40.45,Default,,0,0,0,,TECNA: Argh!
+Dialogue: 0,0:09:40.53,0:09:41.65,Default,,0,0,0,,DARCY: Grrr... arrgh!
+Dialogue: 0,0:09:41.73,0:09:43.13,Default,,0,0,0,,THE WINX: Argh!
+Dialogue: 0,0:09:43.21,0:09:45.69,Default,,0,0,0,,LOUD MUSIC
+Dialogue: 0,0:10:41.85,0:10:43.49,Default,,0,0,0,,ICY GROWLS DEEPLY
+Dialogue: 0,0:10:43.57,0:10:44.97,Default,,0,0,0,,That's enough. I've had it.
+Dialogue: 0,0:10:45.05,0:10:46.89,Default,,0,0,0,,I'm finished toying with you.
+Dialogue: 0,0:10:50.69,0:10:52.81,Default,,0,0,0,,Ah!
+Dialogue: 0,0:10:52.89,0:10:54.45,Default,,0,0,0,,Hahahaha!
+Dialogue: 0,0:11:01.81,0:11:03.09,Default,,0,0,0,,Leave it to me, sister.
+Dialogue: 0,0:11:03.17,0:11:04.53,Default,,0,0,0,,I'll cut'em down to size.
+Dialogue: 0,0:11:06.69,0:11:09.33,Default,,0,0,0,,WIND BLOWS STRONGLY
+Dialogue: 0,0:11:14.57,0:11:16.13,Default,,0,0,0,,ALL GASP
+Dialogue: 0,0:11:32.33,0:11:33.37,Default,,0,0,0,,STELLA: Flora!
+Dialogue: 0,0:11:35.09,0:11:37.25,Default,,0,0,0,,STORMY LAUGHS CRUELLY
+Dialogue: 0,0:11:48.85,0:11:49.97,Default,,0,0,0,,GRIFFIN: Huh?!
+Dialogue: 0,0:11:56.37,0:11:57.61,Default,,0,0,0,,DARCY SCREAMS
+Dialogue: 0,0:11:57.69,0:11:59.57,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:12:01.85,0:12:03.29,Default,,0,0,0,,GRIFFIN: Now!
+Dialogue: 0,0:12:18.93,0:12:20.85,Default,,0,0,0,,THE WINX GASP WITH FATIGUE
+Dialogue: 0,0:12:22.97,0:12:25.93,Default,,0,0,0,,ICY CACKLES EVILLY
+Dialogue: 0,0:12:26.01,0:12:28.85,Default,,0,0,0,,Try breaking free from that,\NMiss goody fairy!
+Dialogue: 0,0:12:28.93,0:12:30.77,Default,,0,0,0,,THE DRAGON FLAME ROARS
+Dialogue: 0,0:12:30.85,0:12:33.85,Default,,0,0,0,,No. Noo... No!
+Dialogue: 0,0:12:36.77,0:12:39.09,Default,,0,0,0,,Grr! Hmph!
+Dialogue: 0,0:12:56.01,0:12:57.61,Default,,0,0,0,,MIRTA: Ahh!
+Dialogue: 0,0:13:01.01,0:13:02.01,Default,,0,0,0,,Mirta!
+Dialogue: 0,0:13:04.09,0:13:05.09,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:13:09.05,0:13:10.13,Default,,0,0,0,,Oh!
+Dialogue: 0,0:13:15.69,0:13:18.65,Default,,0,0,0,,I get the feeling that\NBloom is behind all this!
+Dialogue: 0,0:13:32.65,0:13:33.93,Default,,0,0,0,,STELLA GIGLES HAPPILY
+Dialogue: 0,0:14:06.77,0:14:07.77,Default,,0,0,0,,Oh!
+Dialogue: 0,0:14:11.41,0:14:13.97,Default,,0,0,0,,I thought I'd seen the last of you,\NBloom!
+Dialogue: 0,0:14:14.05,0:14:15.57,Default,,0,0,0,,Ah Hahaha...
+Dialogue: 0,0:14:29.17,0:14:31.01,Default,,0,0,0,,BOTH GIGGLE SHYLY
+Dialogue: 0,0:14:34.13,0:14:36.13,Default,,0,0,0,,LAUGHTER AND GASPS OF WONDER
+Dialogue: 0,0:14:39.33,0:14:41.33,Default,,0,0,0,,BIRD SINGS
+Dialogue: 0,0:14:46.57,0:14:50.05,Default,,0,0,0,,My students and I must return to\NCloud Tower, Faragonda.
+Dialogue: 0,0:14:50.13,0:14:51.13,Default,,0,0,0,,There's a lot to do.
+Dialogue: 0,0:14:51.21,0:14:53.69,Default,,0,0,0,,It'll take a while for things\Nto get back to normal.
+Dialogue: 0,0:14:53.77,0:14:55.53,Default,,0,0,0,,What about the Trix?
+Dialogue: 0,0:14:55.61,0:14:57.81,Default,,0,0,0,,They seem to be waking up\Nfrom a bad dream.
+Dialogue: 0,0:14:57.89,0:15:01.25,Default,,0,0,0,,They were driven mad\Nby their thirst for power.
+Dialogue: 0,0:15:01.33,0:15:03.41,Default,,0,0,0,,The Power of the Dragon\Nbelongs to Bloom
+Dialogue: 0,0:15:03.49,0:15:05.25,Default,,0,0,0,,and she alone can control it.
+Dialogue: 0,0:15:05.33,0:15:09.41,Default,,0,0,0,,Trying to take it away from her\Nwas both crazy and dangerous.
+Dialogue: 0,0:15:09.49,0:15:13.25,Default,,0,0,0,,I can assure you, they will be\Npunished for their crimes.
+Dialogue: 0,0:15:13.33,0:15:17.53,Default,,0,0,0,,They will be sent to Lake Roccaluce\Nfor a retreat of purification.
+Dialogue: 0,0:15:20.73,0:15:21.93,Default,,0,0,0,,Good news from Magix!
+Dialogue: 0,0:15:22.01,0:15:23.61,Default,,0,0,0,,Life is returning back to normal.
+Dialogue: 0,0:15:23.69,0:15:24.73,Default,,0,0,0,,Oh well...
+Dialogue: 0,0:15:24.81,0:15:26.21,Default,,0,0,0,,That's great!
+Dialogue: 0,0:15:29.89,0:15:31.81,Default,,0,0,0,,- Go on, Knut.\N- Hmm?
+Dialogue: 0,0:15:31.89,0:15:34.45,Default,,0,0,0,,Sooner or later,\Nyou'll have to ask her.
+Dialogue: 0,0:15:34.53,0:15:35.53,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:15:38.21,0:15:40.77,Default,,0,0,0,,Excuse us.\NKnut wants to ask you something.
+Dialogue: 0,0:15:40.85,0:15:43.05,Default,,0,0,0,,Go ahead Knut. What is it?
+Dialogue: 0,0:15:43.13,0:15:44.49,Default,,0,0,0,,A-hem, um well, it's like...
+Dialogue: 0,0:15:44.57,0:15:47.81,Default,,0,0,0,,because I think I'm kinda doing well\Nhere at Alfea.
+Dialogue: 0,0:15:47.89,0:15:50.29,Default,,0,0,0,,And uh, maybe I'd like\Nto stay here...
+Dialogue: 0,0:15:50.37,0:15:52.93,Default,,0,0,0,,Um maybe. Like... if there's room...\NY-yes.
+Dialogue: 0,0:15:53.01,0:15:54.89,Default,,0,0,0,,Um that would be nice.
+Dialogue: 0,0:15:54.97,0:15:57.21,Default,,0,0,0,,Knut, if I'm not mistaken...
+Dialogue: 0,0:15:57.29,0:16:00.29,Default,,0,0,0,,you're asking if you can\Nstay here at Alfea.
+Dialogue: 0,0:16:00.37,0:16:01.69,Default,,0,0,0,,What do you say, Griffin?
+Dialogue: 0,0:16:01.77,0:16:04.65,Default,,0,0,0,,Would you mind him staying here\Ninstead of at Cloud Tower?
+Dialogue: 0,0:16:04.73,0:16:06.33,Default,,0,0,0,,I have no objection whatsoever
+Dialogue: 0,0:16:06.41,0:16:09.17,Default,,0,0,0,,and I appreciate your consulting me\Non this matter.
+Dialogue: 0,0:16:09.25,0:16:10.93,Default,,0,0,0,,KNUT LAUGHS HAPPILY
+Dialogue: 0,0:16:14.33,0:16:16.09,Default,,0,0,0,,MUSA: How's it going, Knut?
+Dialogue: 0,0:16:16.17,0:16:17.25,Default,,0,0,0,,Mm.
+Dialogue: 0,0:16:17.33,0:16:18.81,Default,,0,0,0,,Party's gonna start soon.
+Dialogue: 0,0:16:18.89,0:16:20.81,Default,,0,0,0,,Everything's\Ngot to be in tip top shape!
+Dialogue: 0,0:16:20.89,0:16:22.05,Default,,0,0,0,,We'll see you later.
+Dialogue: 0,0:16:26.25,0:16:28.69,Default,,0,0,0,,Hey you two!\NAre you ready for tonight?
+Dialogue: 0,0:16:30.29,0:16:32.53,Default,,0,0,0,,Are you sure you don't want to\Nstay with me here?
+Dialogue: 0,0:16:32.61,0:16:34.61,Default,,0,0,0,,I'm sure. Cloud Tower's my home.
+Dialogue: 0,0:16:34.69,0:16:37.37,Default,,0,0,0,,I'm so glad I found a friend\Nlike Flora.
+Dialogue: 0,0:16:37.45,0:16:38.61,Default,,0,0,0,,Well, to each his own...
+Dialogue: 0,0:16:38.69,0:16:40.65,Default,,0,0,0,,It's not like\Nyou couldn't change your mind.
+Dialogue: 0,0:16:40.73,0:16:42.33,Default,,0,0,0,,Oh, but I don't think I will.
+Dialogue: 0,0:16:42.41,0:16:44.09,Default,,0,0,0,,Cheer up, girls!
+Dialogue: 0,0:16:44.17,0:16:45.77,Default,,0,0,0,,You're going back home!
+Dialogue: 0,0:16:45.85,0:16:47.37,Default,,0,0,0,,Mm...
+Dialogue: 0,0:16:47.45,0:16:48.53,Default,,0,0,0,,Goodbye Lucy.
+Dialogue: 0,0:16:48.61,0:16:49.61,Default,,0,0,0,,I'll miss you.
+Dialogue: 0,0:16:50.69,0:16:52.21,Default,,0,0,0,,Don't worry, Mirta.
+Dialogue: 0,0:16:52.29,0:16:53.29,Default,,0,0,0,,You'll be okay.
+Dialogue: 0,0:16:54.29,0:16:56.37,Default,,0,0,0,,You'll see.
+Dialogue: 0,0:16:56.45,0:16:58.65,Default,,0,0,0,,I know. I just need some time.
+Dialogue: 0,0:17:03.09,0:17:05.21,Default,,0,0,0,,I guess it's time for us to\Nsay goodbye!
+Dialogue: 0,0:17:05.29,0:17:07.49,Default,,0,0,0,,We put up a good fight, Faragonda.
+Dialogue: 0,0:17:07.57,0:17:10.85,Default,,0,0,0,,But now, it's time for our schools\Nto focus on their missions.
+Dialogue: 0,0:17:10.93,0:17:12.41,Default,,0,0,0,,Ah ha...
+Dialogue: 0,0:17:12.49,0:17:13.73,Default,,0,0,0,,Come on, girls! Hurry up!
+Dialogue: 0,0:17:13.81,0:17:16.05,Default,,0,0,0,,Cloud Tower awaits our return.
+Dialogue: 0,0:17:18.53,0:17:22.21,Default,,0,0,0,,WIND BLOWS
+Dialogue: 0,0:17:33.77,0:17:37.53,Default,,0,0,0,,And as far as Icy, Darcy and Stormy\Nare concerned,
+Dialogue: 0,0:17:37.61,0:17:42.21,Default,,0,0,0,,they're headed for Lake Roccaluce\Nfor a purification retreat.
+Dialogue: 0,0:17:44.09,0:17:45.53,Default,,0,0,0,,ICY FUMES
+Dialogue: 0,0:17:48.01,0:17:49.97,Default,,0,0,0,,Bye!
+Dialogue: 0,0:17:50.05,0:17:51.41,Default,,0,0,0,,Mm.
+Dialogue: 0,0:17:51.49,0:17:52.49,Default,,0,0,0,,LOW GROWLS
+Dialogue: 0,0:17:56.33,0:17:58.09,Default,,0,0,0,,Mama! Mama!
+Dialogue: 0,0:18:02.29,0:18:04.13,Default,,0,0,0,,KIKO SNIFFS LOUDLY AND SOBS
+Dialogue: 0,0:18:04.21,0:18:05.69,Default,,0,0,0,,Come on, Kiko.
+Dialogue: 0,0:18:05.77,0:18:07.33,Default,,0,0,0,,Don't be sad.
+Dialogue: 0,0:18:07.41,0:18:10.21,Default,,0,0,0,,Pepe wants to be with his mommy.
+Dialogue: 0,0:18:10.29,0:18:13.29,Default,,0,0,0,,You'd want to stay with me too,\Nwouldn't you?
+Dialogue: 0,0:18:13.37,0:18:14.57,Default,,0,0,0,,Right?
+Dialogue: 0,0:18:18.29,0:18:19.29,Default,,0,0,0,,BLOOM CHUCKLES
+Dialogue: 0,0:18:19.37,0:18:20.73,Default,,0,0,0,,KIKO MEWS HAPPILY
+Dialogue: 0,0:18:31.09,0:18:33.21,Default,,0,0,0,,May I please have your attention?
+Dialogue: 0,0:18:34.49,0:18:38.09,Default,,0,0,0,,We are gathered here to celebrate\Na momentous event.
+Dialogue: 0,0:18:38.17,0:18:41.09,Default,,0,0,0,,Alfea has always been\Nthe school for fairies.
+Dialogue: 0,0:18:41.17,0:18:44.09,Default,,0,0,0,,And so, in honour of\Nthe great courage, loyalty
+Dialogue: 0,0:18:44.17,0:18:47.73,Default,,0,0,0,,and outstanding spirit of\Ncollaboration shown by some of you,
+Dialogue: 0,0:18:47.81,0:18:50.93,Default,,0,0,0,,especially\Nduring the last few days,
+Dialogue: 0,0:18:51.01,0:18:54.49,Default,,0,0,0,,I've decided to renew the concept of\Nthe modern fairy...
+Dialogue: 0,0:18:54.57,0:18:55.89,Default,,0,0,0,,with a new word...
+Dialogue: 0,0:18:55.97,0:18:57.57,Default,,0,0,0,,Winx!
+Dialogue: 0,0:18:57.65,0:18:59.01,Default,,0,0,0,,THE FAIRIES CHEER
+Dialogue: 0,0:19:02.69,0:19:04.61,Default,,0,0,0,,PARTY NOISES
+Dialogue: 0,0:19:14.21,0:19:15.41,Default,,0,0,0,,SALADIN: You think I should?
+Dialogue: 0,0:19:15.49,0:19:16.73,Default,,0,0,0,,Why, of course!
+Dialogue: 0,0:19:16.81,0:19:18.05,Default,,0,0,0,,Go ahead!
+Dialogue: 0,0:19:20.33,0:19:21.77,Default,,0,0,0,,WIZGIZ CHUCKLES
+Dialogue: 0,0:19:24.53,0:19:26.65,Default,,0,0,0,,Oh hahaha!
+Dialogue: 0,0:19:26.73,0:19:27.85,Default,,0,0,0,,ALL LAUGH
+Dialogue: 0,0:19:31.09,0:19:34.53,Default,,0,0,0,,May I propose a toast\Nto Brandon and Stella.
+Dialogue: 0,0:19:34.61,0:19:36.29,Default,,0,0,0,,Why? Did I miss something?
+Dialogue: 0,0:19:36.37,0:19:37.89,Default,,0,0,0,,Yeah, a toast for what?
+Dialogue: 0,0:19:37.97,0:19:38.97,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:19:39.05,0:19:41.81,Default,,0,0,0,,It's a toast to celebrate the fact\Nthat you are not a Prince...
+Dialogue: 0,0:19:41.89,0:19:44.01,Default,,0,0,0,,And... that I don't mind one bit!
+Dialogue: 0,0:19:44.09,0:19:45.61,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:47.53,0:19:48.69,Default,,0,0,0,,ALL LAUGH AND CHEER
+Dialogue: 0,0:19:50.49,0:19:51.65,Default,,0,0,0,,Something tells me that
+Dialogue: 0,0:19:51.73,0:19:54.21,Default,,0,0,0,,we'll soon have another reason\Nto raise our glasses,
+Dialogue: 0,0:19:54.29,0:19:56.33,Default,,0,0,0,,right, Tecna?
+Dialogue: 0,0:19:56.41,0:19:57.41,Default,,0,0,0,,TECNA: Mm...
+Dialogue: 0,0:19:57.49,0:19:58.73,Default,,0,0,0,,TIMMY: Nn ...
+Dialogue: 0,0:19:58.81,0:19:59.89,Default,,0,0,0,,TECNA CHUCKLES SHYLY
+Dialogue: 0,0:20:01.57,0:20:03.65,Default,,0,0,0,,KNUT: Mm mm mmm!
+Dialogue: 0,0:20:13.93,0:20:15.41,Default,,0,0,0,,Hey! The nymphs!
+Dialogue: 0,0:20:25.45,0:20:26.45,Default,,0,0,0,,CRICKETS CHIRP
+Dialogue: 0,0:20:38.13,0:20:39.69,Default,,0,0,0,,Bloom, are you okay?
+Dialogue: 0,0:20:39.77,0:20:41.37,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:20:41.45,0:20:42.85,Default,,0,0,0,,I should be happy huh?
+Dialogue: 0,0:20:42.93,0:20:44.41,Default,,0,0,0,,Well, aren't you?
+Dialogue: 0,0:20:46.41,0:20:47.49,Default,,0,0,0,,Mmm.
+Dialogue: 0,0:20:47.57,0:20:50.21,Default,,0,0,0,,I dunno. I keep thinking about\Nmy adoptive parents,
+Dialogue: 0,0:20:50.29,0:20:51.81,Default,,0,0,0,,my birth parents, my past,
+Dialogue: 0,0:20:51.89,0:20:54.89,Default,,0,0,0,,and there are still so many things\NI don't get.
+Dialogue: 0,0:20:54.97,0:20:56.17,Default,,0,0,0,,SKY SIGHS
+Dialogue: 0,0:20:56.25,0:20:57.29,Default,,0,0,0,,No kidding!
+Dialogue: 0,0:20:57.37,0:20:59.37,Default,,0,0,0,,Listen, whatever it is\Nyou choose to do...
+Dialogue: 0,0:20:59.45,0:21:02.13,Default,,0,0,0,,I want you to know\Nthat you're not alone.
+Dialogue: 0,0:21:03.13,0:21:04.89,Default,,0,0,0,,BOTH SIGH
